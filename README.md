@@ -1,2 +1,4 @@
 # SCMM-Releases
-Signed beta downloads for Spooky Castle Mod Manager. Application source remains private. No release is published yet.
+Signed private-beta downloads for Spooky Castle Mod Manager. Application source remains private.
+
+Current private-beta release: [scmm-0.1.0-beta.10](https://github.com/PeyPeyup/SCMM-Releases/releases/tag/scmm-0.1.0-beta.10).
